@@ -127,7 +127,7 @@ function PreviewCard({ value }: { value: ExperienceData }) {
         <small>CONGRATULATIONS</small>
         <strong>{value.name || 'Your Name'}</strong>
         <span>{value.degree || 'Your Degree'}</span>
-        <p>{value.institution || 'Your Institution'} · {value.year || '2026'}</p>
+        <p>{value.institution || 'Your Institution'} · {value.year || 'Year'}</p>
       </div>
     </div>
   )
@@ -170,10 +170,10 @@ function CustomizePage() {
           {step === 1 ? (
             <div className="form-grid">
               {[
-                ['name', 'Graduate’s full name', 'Alex Morgan'],
+                ['name', 'Graduate’s full name', 'Taufeeq Abdurrahman'],
                 ['nickname', 'Nickname or subtitle', 'The Graduate'],
                 ['degree', 'Degree or qualification', 'Bachelor of Science'],
-                ['institution', 'Institution name', 'Westbridge University'],
+                ['institution', 'Institution name', 'Bayero University Kano'],
                 ['year', 'Graduation year', '2026'],
               ].map(([field, label, placeholder]) => (
                 <label className={field === 'year' ? 'field short' : 'field'} key={field}>

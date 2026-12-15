@@ -13,12 +13,12 @@ const themes: ThemeId[] = ['royal', 'pink', 'blue', 'cosmic']
 
 export const defaultExperience: ExperienceData = {
   v: 1,
-  name: 'Alex Morgan',
-  degree: 'Bachelor of Science',
-  institution: 'Westbridge University',
-  year: '2026',
+  name: '',
+  degree: '',
+  institution: '',
+  year: '',
   message: 'May this achievement be the beginning of extraordinary things.',
-  nickname: 'The Graduate',
+  nickname: '',
   theme: 'royal',
 }
 
