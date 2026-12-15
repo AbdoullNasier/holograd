@@ -1,6 +1,6 @@
 import { lazy, Suspense, useMemo, useState } from 'react'
 import { BrowserRouter, Link, Route, Routes as RouterRoutes, useNavigate, useSearchParams } from 'react-router-dom'
-import { ArrowRight, Check, Copy, Facebook, GraduationCap, Menu, MessageCircle, Share2, Sparkles, X } from 'lucide-react'
+import { ArrowRight, Check, Copy, Facebook, GraduationCap, Menu, Share2, Sparkles, X } from 'lucide-react'
 import { AnimatePresence, motion } from 'framer-motion'
 import type { ExperienceData, ThemeId } from './types'
 import { createExperienceUrl, decodeExperience, defaultExperience, FIELD_LIMITS, validateExperience } from './utils/experience'
@@ -8,6 +8,15 @@ import { copyText, nativeShare, socialUrl } from './utils/share'
 import ThreeFallback from './components/ThreeFallback'
 
 const HologramScene = lazy(() => import('./components/HologramScene'))
+
+function WhatsAppIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1-4.2A8.5 8.5 0 1 1 20.5 11.7Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+      <path d="M8.2 7.6c.2-.4.4-.4.7-.4h.5c.2 0 .3.1.4.4l.7 1.7c.1.3.1.5-.1.7l-.5.6c-.1.2-.2.3 0 .6.4.7 1 1.3 1.6 1.7.6.4 1.1.7 1.5.9.2.1.4.1.5-.1l.7-1c.2-.2.4-.3.6-.2l1.7.8c.3.1.5.2.5.4.1.2 0 1-.2 1.4-.3.5-.9.9-1.5 1-.4.1-.9.2-2.9-.6-2.4-1-4-3.3-4.1-3.5-.2-.2-1-1.3-1-2.5 0-1.2.6-1.8.9-1.9Z" fill="currentColor" />
+    </svg>
+  )
+}
 
 const themes: Array<{ id: ThemeId; name: string; description: string }> = [
   { id: 'royal', name: 'Royal Purple & Gold', description: 'Cinematic and majestic' },
@@ -294,7 +303,7 @@ function ExperiencePage() {
             </div>
             <div className="social-row">
               <a aria-label="Share on Facebook" href={socialUrl('facebook', link)} target="_blank" rel="noreferrer"><Facebook /></a>
-              <a aria-label="Share on WhatsApp" href={socialUrl('whatsapp', link)} target="_blank" rel="noreferrer"><MessageCircle /></a>
+              <a aria-label="Share on WhatsApp" href={socialUrl('whatsapp', link)} target="_blank" rel="noreferrer"><WhatsAppIcon /></a>
             </div>
             {feedback && <p className="share-feedback" role="status">{feedback}</p>}
             <Link className="create-own" to="/create">Create Your Own Graduation Surprise <ArrowRight size={16} /></Link>
