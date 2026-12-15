@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><radialGradient id="g" cx="50%" cy="45%"><stop offset="0" stop-color="#6d3eb5"/><stop offset=".55" stop-color="#1b102e"/><stop offset="1" stop-color="#080611"/></radialGradient></defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g transform="translate(600 260)" fill="none" stroke="#dfbf72">
+    <path d="M-210-20 0-100 210-20 0 60Z" fill="#171027" stroke-width="5"/>
+    <path d="M-115 44v120c0 50 50 82 115 104 65-22 115-54 115-104V44L0 106Z" fill="#171027" stroke-width="5"/>
+    <path d="M205-20v220" stroke-width="8"/>
+  </g>
+  <text x="600" y="520" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="70">HOLOGRAD</text>
+  <text x="600" y="575" text-anchor="middle" fill="#dfbf72" font-family="sans-serif" font-size="22" letter-spacing="6">YOUR ACHIEVEMENT. YOUR MOMENT. YOUR MAGIC.</text>
+</svg>
